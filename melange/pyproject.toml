@@ -2,11 +2,18 @@
 name = "melange"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["dagger-io ==0.18.4"]
+dependencies = ["dagger-io ==0.18.4", "dagger-clients-core"]
 
 [tool.uv.sources]
-dagger-io = { path = "sdk", editable = true }
+dagger-io = { workspace = true }
+dagger-clients-core = { workspace = true }
 
 [build-system]
 requires = ["hatchling==1.25.0"]
 build-backend = "hatchling.build"
+
+[tool.uv.workspace]
+members = ["sdk", "clients/core"]
+
+[tool.dagger]
+global-client = true

@@ -1,6 +1,6 @@
 name = "grype"
-engineVersion = "v0.21.10"
+engineVersion = "v1.0.0"
 disableDefaultFunctionCaching = true
 
 [runtime]
-  source = "python"
+source = "dagger.io/sdk/python/runtime@v1"

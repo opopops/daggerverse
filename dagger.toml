@@ -38,3 +38,14 @@ source = "dagger.io/python/uv"
 
 [modules.apko]
 source = "apko"
+
+[sdks.python.scopes.melange]
+is-module = true
+
+[sdks.python.scopes.helm]
+clients = ["./crane"]
+is-module = true
+
+[sdks.python.scopes.docker]
+clients = ["./cosign", "./crane", "./grype"]
+is-module = true

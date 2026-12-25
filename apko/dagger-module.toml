@@ -1,18 +1,6 @@
 name = "apko"
-engineVersion = "v0.21.10"
+engineVersion = "v1.0.0"
 disableDefaultFunctionCaching = true
 
 [runtime]
-  source = "python"
-
-[[dependencies]]
-  name = "cosign"
-  source = "../cosign"
-
-[[dependencies]]
-  name = "crane"
-  source = "../crane"
-
-[[dependencies]]
-  name = "grype"
-  source = "../grype"
+source = "dagger.io/sdk/python/runtime@v1"

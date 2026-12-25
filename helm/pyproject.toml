@@ -5,6 +5,8 @@ requires-python = ">=3.12"
 dependencies = [
     "dagger-io",
     "pyyaml>=6.0.2",
+    "dagger-clients-core",
+    "dagger-clients-crane",
 ]
 
 [build-system]
@@ -12,4 +14,12 @@ requires = ["hatchling==1.25.0"]
 build-backend = "hatchling.build"
 
 [tool.uv.sources]
-dagger-io = { path = "sdk", editable = true }
+dagger-io = { workspace = true }
+dagger-clients-core = { workspace = true }
+dagger-clients-crane = { workspace = true }
+
+[tool.uv.workspace]
+members = ["sdk", "clients/core", "clients/crane"]
+
+[tool.dagger]
+global-client = true
