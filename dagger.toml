@@ -1,0 +1,40 @@
+[modules.dagger-python-sdk]
+source = "github.com/dagger/python-sdk"
+
+[sdks.python]
+module = "dagger-python-sdk"
+
+[sdks.python.scopes.apko]
+is-module = true
+clients = [
+  "./cosign",
+  "./crane",
+  "./grype",
+]
+
+[sdks.python.scopes.cosign]
+is-module = true
+
+[sdks.python.scopes.crane]
+is-module = true
+
+[sdks.python.scopes.grype]
+is-module = true
+
+[modules.go]
+source = "dagger.io/go"
+
+[modules.mypy]
+source = "dagger.io/python/mypy"
+
+[modules.pytest]
+source = "dagger.io/python/pytest"
+
+[modules.ruff]
+source = "dagger.io/python/ruff"
+
+[modules.uv]
+source = "dagger.io/python/uv"
+
+[modules.apko]
+source = "apko"
